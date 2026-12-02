@@ -8,44 +8,20 @@
   <iframe src="" title="yay" id="yay" style="width:100%;height:90%" allow="gamepad *;" referrerpolicy="no-referrer"></iframe>
     <br>
    
-    
+   
     <button onclick="rem();document.getElementById('yay').setAttribute('src','https://www.google.com/webhp?igu=1')">Google variant</button>
 
-   
-    <p id='namea'></p>
+
     <script>
       function rem(){
         document.getElementById('yay').setAttribute('src','');document.getElementById('yay').removeAttribute('srcdoc')
       }
-      function na(){
-        rem()
-        var ms=document.getElementById("ha").value;
-        var vh=document.getElementById("yay");
-        vh.setAttribute('src',ms);
-      }
-      function hoho(){
-        var frameish=document.getElementById('yay').src
-        document.getElementById('namea').innerHTML=frameish
-      }
-      function nb(){
-        var ms=document.getElementById("ha").value;
-        var re=ms.replace("watch?v=","embed/");
-        rem()
-        var vh=document.getElementById("yay");
-        vh.setAttribute('src',re);
-      }
-      function aha(){
-         var doc=document.getElementById('yay');
-         rem()
-         doc.setAttribute("srcdoc",document.getElementById('ha').value);
-      }
+
       function yaha(){
         document.getElementById('namea').innerText=document.getElementById('yay').contentDocument.getElementsByTagName('html')[0].outerHTML;
-        //https://stackoverflow.com/questions/4730865/getting-the-source-code-of-an-iframe//'s code.
+
       }
-      function screwyou(){
-        
-      }
+   
     </script>
   </body>
 </html>
